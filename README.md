@@ -1,7 +1,7 @@
 # 📊 E-Commerce Sales & Profit Analysis Dashboard (Power BI)
 
 ## 📌 Project Overview
-This project analyzes the **2018 sales and profit performance** of an Indian e-commerce retail store. Using Microsoft Power BI, an interactive dashboard was built to track revenue, profitability, customer ordering patterns, payment preferences, and regional performance across India.
+This project analyzes the **2026 sales and profit performance** of an Indian e-commerce retail store. Using Microsoft Power BI, an interactive dashboard was built to track revenue, profitability, customer ordering patterns, payment preferences, and regional performance across India.
 
 ## 📂 Dataset Description
 The project uses two relational CSV datasets connected via a one-to-many relationship on **`Order ID`**:
@@ -12,7 +12,7 @@ The project uses two relational CSV datasets connected via a one-to-many relatio
 
 2. **`Orders.csv` (`Orders_2DjP-N.csv`)**
    * **Description:** Contains order dates, customer names, and geographical details.
-   * **Columns:** `Order ID`, `Order Date` (Jan 2018 – Dec 2018), `CustomerName`, `State`, and `City`.
+   * **Columns:** `Order ID`, `Order Date` (Jan 2026 – Dec 2026), `CustomerName`, `State`, and `City`.
 
 
 
