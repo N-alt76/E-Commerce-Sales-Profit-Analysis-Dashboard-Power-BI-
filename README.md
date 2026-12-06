@@ -14,9 +14,7 @@ The project uses two relational CSV datasets connected via a one-to-many relatio
    * **Description:** Contains order dates, customer names, and geographical details.
    * **Columns:** `Order ID`, `Order Date` (Jan 2018 – Dec 2018), `CustomerName`, `State`, and `City`.
 
-## 🖼️ Dashboard Preview
-![Power BI Dashboard](images/dashboard.png)
-*(Note: Replace `images/dashboard.png` with the actual path to your screenshot file)*
+
 
 ## 📈 Key Analysis & Insights
 * **Category & Sub-Category Performance:** Compares total revenue, profit margins, and units sold across Electronics, Clothing, and Furniture.
